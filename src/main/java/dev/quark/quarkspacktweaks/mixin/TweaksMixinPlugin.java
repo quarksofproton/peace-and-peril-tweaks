@@ -15,7 +15,7 @@ public final class TweaksMixinPlugin implements IMixinConfigPlugin {
             "smallships.", "smallships",
             "dynamictrees.", "dynamictrees",
             "wildernature.", "wildernature",
-            "spellengine.", "spell_engine");
+            "client.", "spell_engine");
 
     @Override public void onLoad(String mixinPackage) {}
     @Override public String getRefMapperConfig() { return null; }

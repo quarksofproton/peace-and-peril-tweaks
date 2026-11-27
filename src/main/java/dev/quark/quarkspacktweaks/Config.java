@@ -43,8 +43,8 @@ public final class Config {
         SPELL_OUTLINE_ENABLED = k.comment("While you cast a Spell Engine spell, outline nearby hostile mobs so spell particles do not hide them.")
                 .define("enabled", true);
         SPELL_OUTLINE_RADIUS = k.comment("Radius in blocks.").defineInRange("radius", 16, 4, 64);
-        SPELL_OUTLINE_COLOR = k.comment("Outline colour as RRGGBB hex. Spell Engine's own red outline on its targets is kept.")
-                .define("color", "FF8C00");
+        SPELL_OUTLINE_COLOR = k.comment("Outline colour as RRGGBB hex (default yellow; Spell Engine colours its own targets by spell school, fire is FF3300, and those are kept).")
+                .define("color", "FFD700");
         k.pop();
         CLIENT_SPEC = k.build();
     }

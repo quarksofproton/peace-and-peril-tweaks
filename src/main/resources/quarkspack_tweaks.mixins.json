@@ -4,7 +4,18 @@
   "package": "dev.quark.quarkspacktweaks.mixin",
   "plugin": "dev.quark.quarkspacktweaks.mixin.TweaksMixinPlugin",
   "compatibilityLevel": "JAVA_21",
-  "mixins": [],
-  "client": [],
-  "injectors": { "defaultRequire": 0 }
+  "mixins": [
+    "champions.ChampionSpawnHandlerMixin",
+    "dynamictrees.SeasonContextMixin",
+    "smallships.CommonModBusMixin",
+    "wildernature.TermiteBlockMixin",
+    "wildernature.TermiteEntityMixin"
+  ],
+  "client": [
+    "client.EntityTeamColorMixin",
+    "client.MinecraftGlowMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
 }
