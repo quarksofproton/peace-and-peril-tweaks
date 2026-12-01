@@ -1,4 +1,4 @@
-package dev.quark.quarkspacktweaks.mixin;
+package dev.peaceandperil.tweaks.mixin;
 
 import java.util.List;
 import java.util.Map;

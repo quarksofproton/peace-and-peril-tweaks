@@ -1,4 +1,4 @@
-package dev.quark.quarkspacktweaks;
+package dev.peaceandperil.tweaks;
 
 import net.neoforged.neoforge.common.ModConfigSpec;
 

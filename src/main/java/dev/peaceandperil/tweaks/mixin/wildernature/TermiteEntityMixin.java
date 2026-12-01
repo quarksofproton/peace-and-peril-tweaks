@@ -1,4 +1,4 @@
-package dev.quark.quarkspacktweaks.mixin.wildernature;
+package dev.peaceandperil.tweaks.mixin.wildernature;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.nbt.CompoundTag;

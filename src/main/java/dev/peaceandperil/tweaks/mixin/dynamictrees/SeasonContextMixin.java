@@ -1,10 +1,10 @@
-package dev.quark.quarkspacktweaks.mixin.dynamictrees;
+package dev.peaceandperil.tweaks.mixin.dynamictrees;
 
 import com.dtteam.dynamictrees.api.season.ClimateZoneType;
 import com.dtteam.dynamictrees.systems.season.SeasonContext;
 import com.llamalad7.mixinextras.injector.wrapmethod.WrapMethod;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
-import dev.quark.quarkspacktweaks.Config;
+import dev.peaceandperil.tweaks.Config;
 import org.spongepowered.asm.mixin.Mixin;
 
 /**

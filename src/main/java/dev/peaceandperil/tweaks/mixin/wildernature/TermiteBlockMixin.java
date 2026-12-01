@@ -1,6 +1,6 @@
-package dev.quark.quarkspacktweaks.mixin.wildernature;
+package dev.peaceandperil.tweaks.mixin.wildernature;
 
-import dev.quark.quarkspacktweaks.Config;
+import dev.peaceandperil.tweaks.Config;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.AABB;

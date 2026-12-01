@@ -1,4 +1,4 @@
-package dev.quark.quarkspacktweaks.compat;
+package dev.peaceandperil.tweaks.compat;
 
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.MobCategory;

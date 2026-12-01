@@ -1,6 +1,6 @@
-package dev.quark.quarkspacktweaks.mixin.smallships;
+package dev.peaceandperil.tweaks.mixin.smallships;
 
-import dev.quark.quarkspacktweaks.Config;
+import dev.peaceandperil.tweaks.Config;
 import net.neoforged.fml.event.config.ModConfigEvent;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;

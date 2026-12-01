@@ -1,7 +1,7 @@
-package dev.quark.quarkspacktweaks.compat;
+package dev.peaceandperil.tweaks.compat;
 
-import dev.quark.quarkspacktweaks.Config;
-import dev.quark.quarkspacktweaks.QuarksPackTweaks;
+import dev.peaceandperil.tweaks.Config;
+import dev.peaceandperil.tweaks.PeaceAndPerilTweaks;
 import java.util.List;
 import java.util.concurrent.atomic.AtomicInteger;
 import net.minecraft.core.Holder;
@@ -52,7 +52,7 @@ public final class ChampionsCleanup {
         if (entity.getHealth() > entity.getMaxHealth()) entity.setHealth(entity.getMaxHealth());
         int n = CLEANED.incrementAndGet();
         if (n <= 20 || n % 100 == 0) {
-            QuarksPackTweaks.LOGGER.info("Removed champion status from non-hostile {} at {} ({} so far)",
+            PeaceAndPerilTweaks.LOGGER.info("Removed champion status from non-hostile {} at {} ({} so far)",
                     BuiltInRegistries.ENTITY_TYPE.getKey(entity.getType()), entity.blockPosition().toShortString(), n);
         }
     }

@@ -1,7 +1,7 @@
-package dev.quark.quarkspacktweaks.mixin.champions;
+package dev.peaceandperil.tweaks.mixin.champions;
 
-import dev.quark.quarkspacktweaks.Config;
-import dev.quark.quarkspacktweaks.compat.HostileCheck;
+import dev.peaceandperil.tweaks.Config;
+import dev.peaceandperil.tweaks.compat.HostileCheck;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.entity.LivingEntity;
 import org.spongepowered.asm.mixin.Mixin;

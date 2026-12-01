@@ -1,8 +1,8 @@
 {
   "required": false,
   "minVersion": "0.8",
-  "package": "dev.quark.quarkspacktweaks.mixin",
-  "plugin": "dev.quark.quarkspacktweaks.mixin.TweaksMixinPlugin",
+  "package": "dev.peaceandperil.tweaks.mixin",
+  "plugin": "dev.peaceandperil.tweaks.mixin.TweaksMixinPlugin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
     "champions.ChampionSpawnHandlerMixin",

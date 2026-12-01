@@ -1,7 +1,7 @@
-package dev.quark.quarkspacktweaks.client;
+package dev.peaceandperil.tweaks.client;
 
-import dev.quark.quarkspacktweaks.Config;
-import dev.quark.quarkspacktweaks.compat.HostileCheck;
+import dev.peaceandperil.tweaks.Config;
+import dev.peaceandperil.tweaks.compat.HostileCheck;
 import it.unimi.dsi.fastutil.objects.ReferenceOpenHashSet;
 import java.util.List;
 import java.util.Set;

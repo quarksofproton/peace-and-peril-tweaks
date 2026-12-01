@@ -1,4 +1,4 @@
-package dev.quark.quarkspacktweaks.client;
+package dev.peaceandperil.tweaks.client;
 
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;

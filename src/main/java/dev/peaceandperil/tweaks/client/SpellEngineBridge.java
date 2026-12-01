@@ -1,6 +1,6 @@
-package dev.quark.quarkspacktweaks.client;
+package dev.peaceandperil.tweaks.client;
 
-import dev.quark.quarkspacktweaks.QuarksPackTweaks;
+import dev.peaceandperil.tweaks.PeaceAndPerilTweaks;
 import java.lang.invoke.MethodHandle;
 import java.lang.invoke.MethodHandles;
 import java.lang.invoke.MethodType;
@@ -27,7 +27,7 @@ final class SpellEngineBridge {
             targets = lookup.findVirtual(casterClient, "getCurrentTargets", MethodType.methodType(List.class));
             ok = true;
         } catch (ReflectiveOperationException | LinkageError e) {
-            QuarksPackTweaks.LOGGER.warn("Spell Engine API not found; spell-cast outline disabled", e);
+            PeaceAndPerilTweaks.LOGGER.warn("Spell Engine API not found; spell-cast outline disabled", e);
         }
     }
 
@@ -55,6 +55,6 @@ final class SpellEngineBridge {
 
     private static void disable(Throwable t) {
         ok = false;
-        QuarksPackTweaks.LOGGER.warn("Spell-cast outline disabled after a Spell Engine error", t);
+        PeaceAndPerilTweaks.LOGGER.warn("Spell-cast outline disabled after a Spell Engine error", t);
     }
 }
