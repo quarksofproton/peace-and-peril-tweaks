@@ -27,7 +27,11 @@ sourceSets.main.resources {
 }
 
 repositories {
-    // Add here additional repositories if required by some of the dependencies below.
+    // Modrinth maven for the compile-only target mods (coordinates: maven.modrinth:<project id>:<version id>).
+    exclusiveContent {
+        forRepository { maven { name = 'Modrinth'; url = 'https://api.modrinth.com/maven' } }
+        filter { includeGroup 'maven.modrinth' }
+    }
 }
 
 base {
@@ -116,8 +120,12 @@ configurations {
 }
 
 dependencies {
-    // Target mods, compile only; the real jars come from the modpack at runtime. Copied from ~/Minecraft/mods into libs/ (not committed).
-    compileOnly fileTree(dir: 'libs', include: ['*.jar'])
+    // Target mods, compile only; the real jars come from the modpack at runtime. Pinned to the versions in the pack.
+    compileOnly 'maven.modrinth:VJZc5cJx:OQnVOM7w' // Champions 21.1.1.7
+    compileOnly 'maven.modrinth:vdjF5PL5:G4uJ0UA0' // Dynamic Trees 1.7.2
+    compileOnly 'maven.modrinth:AAiRU4aQ:CyiRcevd' // Let's Do WilderNature 1.1.4
+    compileOnly 'maven.modrinth:rGWEHQrP:2iLK0Wz6' // Small Ships 2.0.2
+    compileOnly 'maven.modrinth:XvoWJaA2:IYoY9AHA' // Spell Engine 1.10.9
     // Example optional mod dependency with JEI
     // The JEI API is declared for compile time use, while the full JEI artifact is used at runtime
     // compileOnly "mezz.jei:jei-${mc_version}-common-api:${jei_version}"
