@@ -15,7 +15,7 @@ import com.mojang.logging.LogUtils;
 
 @Mod(PeaceAndPerilTweaks.MOD_ID)
 public final class PeaceAndPerilTweaks {
-    public static final String MOD_ID = "peace_and_peril_tweaks";
+    public static final String MOD_ID = "pnp_tweaks";
     public static final Logger LOGGER = LogUtils.getLogger();
 
     public PeaceAndPerilTweaks(IEventBus modBus, ModContainer container) {
